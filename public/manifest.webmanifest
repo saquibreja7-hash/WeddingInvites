@@ -1,0 +1,15 @@
+{
+  "name": "ShaadiInvite",
+  "short_name": "ShaadiInvite",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf8f1",
+  "theme_color": "#ad143d",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}
